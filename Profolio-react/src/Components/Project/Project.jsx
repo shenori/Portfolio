@@ -70,14 +70,14 @@ const projects = [
     id: 1,
     tag: "web-dev",
     category: "Web Dev",
-    status: "In Progress",
-    statusColor: "status-progress",
+    status: "Completed",
+    statusColor: "status-done",
     title: "CrackCode",
     subtitle: "Gamified Learning Platform",
     description:
       "A gamified learning platform designed to make coding education engaging and interactive with challenges, progress tracking, and achievement systems.",
     tools: ["React", "Node.js", "MongoDB", "Express"],
-    type: "Group Project • 2025 - Present",
+    type: "Group Project • 2025 - 2026",
     links: {
       live: "https://crackcodehq.com/",
       github: "https://github.com/CrackCode-dev/CrackCode-Main",
