@@ -3,6 +3,68 @@ import { FaFigma, FaGithub, FaExternalLinkAlt } from "react-icons/fa";
 import "./Project.css";
 
 const projects = [
+  // ── Featured / current ───────────────────────────────────────────
+  {
+    id: 12,
+    tag: "web-dev",
+    category: "Web Dev",
+    status: "Live",
+    statusColor: "status-done",
+    title: "Naari",
+    subtitle: "Sri Lankan Saree E-Commerce Store — Founder & Developer",
+    description:
+      "A full online storefront built from scratch with 52 products across a multi-level category tree, cart, wishlist, user accounts with social login, and WhatsApp order handoff. Migrated the data layer from MongoDB to MySQL using a re-runnable migration command that moved live data.",
+    tools: ["Laravel 13", "PHP 8.3", "MySQL", "Livewire", "Tailwind CSS"],
+    type: "Founder & Developer • Present",
+    links: {
+      live: "https://naarilk.com/",
+    },
+  },
+  {
+    id: 13,
+    tag: "fullstack",
+    category: "Full Stack Applications",
+    status: "In Progress",
+    statusColor: "status-progress",
+    title: "Printcare PO Tracker",
+    subtitle: "Purchase Order Verification Platform — Printcare PLC",
+    description:
+      "An internal web app tracking purchase orders extracted from the company mailbox by an AI pipeline, queueing the ones two models disagreed on for human review. Includes a verification desk showing the original attachment beside an editable form, plus Microsoft Entra sign-in with per-user and admin access.",
+    tools: ["React 18", "Vite", "FastAPI", "Python", "Firestore", "Microsoft Entra ID", "Microsoft Graph"],
+    type: "Internship • Present",
+    links: {},
+  },
+  {
+    id: 14,
+    tag: "web-dev",
+    category: "Web Dev",
+    status: "Live",
+    statusColor: "status-done",
+    title: "Stone Garden",
+    subtitle: "Ayurveda Resort Website",
+    description:
+      "Built an admin panel for a live hotel website so the owner can change room prices, dates and photos, and improved the site's Google search ranking.",
+    tools: ["React 18", "Vite", "Node.js", "Express", "JavaScript", "HTML", "CSS"],
+    type: "Developer • 2026",
+    links: {
+      live: "https://stone-garden.de/",
+    },
+  },
+  {
+    id: 15,
+    tag: "fullstack",
+    category: "Full Stack Applications",
+    status: "Completed",
+    statusColor: "status-done",
+    title: "Garment Factory Management System",
+    subtitle: "Production ERP — Order to Cutting",
+    description:
+      "A web-based system for running a garment factory's production, from the buyer's order to cutting. Handles sales orders (buyer POs and colour/size quantities), styles and materials, fabric stock and store locations, cut order planning, lay plans, roll allocation and material issue, with stock and production reports. Replaces manual Excel tracking with one central system used by the merchandising, stores and cutting departments.",
+    tools: ["Angular", "Node.js", "Express", "MySQL"],
+    type: "ERP System",
+    links: {},
+  },
+
   // ── Web Dev ──────────────────────────────────────────────────────
   {
     id: 1,
@@ -115,6 +177,21 @@ const projects = [
     },
   },
 
+  {
+    id: 16,
+    tag: "java",
+    category: "Backend APIs",
+    status: "In Progress",
+    statusColor: "status-progress",
+    title: "Air Ticket Collector",
+    subtitle: "Air Ticket Management System",
+    description:
+      "A back-end air ticket management system for managing airports, tickets and travel data, built with Java and Spring Boot, with JPA database integration and a responsive Angular frontend planned.",
+    tools: ["Java", "Spring Boot", "MySQL", "JPA", "Angular"],
+    type: "Individual Project • Present",
+    links: {},
+  },
+
   // ── Full Stack ────────────────────────────────────────────────────
   {
     id: 10,
@@ -194,6 +271,8 @@ const projects = [
 const FILTERS = [
   { label: "All",          value: "all"      },
   { label: "Web Dev",      value: "web-dev"  },
+  { label: "Full Stack",   value: "fullstack" },
+  { label: "Java & APIs",  value: "java"     },
   { label: "UI/UX Design", value: "ui-ux"   },
   { label: "Other",        value: "other"    },
 ];

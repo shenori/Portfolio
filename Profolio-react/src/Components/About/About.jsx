@@ -1,15 +1,33 @@
 import "./About.css";
 
 const About = () => {
-  const education = [
+  const experience = [
     {
-      period: "2023 - Present",
-      title: "BSc (Hons) Computer Science",
-      institution: "University of Westminster | IIT",
-      details: "Second Year - Studying OOP, Database Systems, Server-side Web Development, and Algorithms",
+      period: "Present",
+      title: "Intern Software Engineer",
+      institution: "Printcare PLC",
+      details:
+        "Building workflow automation and internal tools with n8n, Python and React, including the PO Tracker purchase-order verification platform.",
     },
     {
-      period: "2022",
+      period: "Present",
+      title: "Founder & Developer",
+      institution: "Naari – Sri Lankan Saree E-Commerce Store",
+      details:
+        "Built and run naarilk.com from scratch with Laravel, Livewire, MySQL and Tailwind CSS.",
+    },
+  ];
+
+  const education = [
+    {
+      period: "2024 - Present",
+      title: "BSc (Hons) Computer Science",
+      institution: "University of Westminster | IIT",
+      details:
+        "Second Year - Studying OOP, Database Systems, Server-side Web Development, Algorithms and the Software Development Group Project. Passed all 6 first-year modules (120 credits).",
+    },
+    {
+      period: "2023 - 2024",
       title: "Foundation Certificate",
       institution: "IIT Campus",
       details: "Completed foundation course in computing fundamentals",
@@ -25,7 +43,9 @@ const About = () => {
   const achievements = [
     "UoW Problem Solving International Hackathon 2025 - Team Leader",
     "Code Golf 2024 Participant - Problem Solving Skills",
-    "Assistant PR - Wattala Toastmasters Club (2025 - Present)",
+    "Vice President PR - Wattala Toastmasters Club (2026 - Present)",
+    "Assistant PR - Wattala Toastmasters Club (2025)",
+    "Toastmasters Speech Contest Participant",
     "IEEE Student & Computer Society Member - IIT (2025 - Present)",
     "ModelX 2025 Participant",
     "Cutting Edge 2025 Volunteer",
@@ -56,25 +76,26 @@ const About = () => {
             <div className="about-intro glass-card">
               <h3>Who I Am</h3>
               <p>
-                I am a passionate and detail-oriented developer with a strong interest in 
-                <strong> full-stack web development</strong>, specializing in front-end 
-                technologies like <strong>React</strong> and back-end development using 
-                <strong> Node.js</strong> and <strong>Laravel</strong>. I enjoy building 
-                efficient, user-friendly applications by combining clean code with 
-                practical functionality.
+                I am a Computer Science undergraduate at the <strong>University of
+                Westminster</strong> (in collaboration with IIT) and an <strong>Intern
+                Software Engineer at Printcare PLC</strong>, with hands-on experience in
+                full-stack web development using <strong>Laravel</strong>, <strong>PHP</strong>,
+                <strong> MySQL</strong>, <strong>React</strong>, <strong>Next.js</strong>,
+                <strong> Node.js</strong> and <strong>FastAPI</strong>.
               </p>
               <p>
-                One of my recent projects is a <strong>full-stack Inventory Management 
-                System</strong> built with <strong>Next.js</strong> and <strong>Laravel</strong>, 
-                featuring role-based authentication using Laravel Sanctum, real-time 
-                borrowing tracking, audit logging, and a fully responsive dark-themed 
-                dashboard — deployed on <strong>Vercel</strong> and <strong>Railway</strong>.
+                I am the founder of <strong>Naari</strong>, a Sri Lankan saree e-commerce
+                store I built from scratch, including a live data migration from
+                <strong> MongoDB</strong> to <strong>MySQL</strong>. At Printcare, I work on
+                workflow automation and internal tools using <strong>n8n</strong>,
+                <strong> Python</strong> and <strong>React</strong>.
               </p>
               <p>
-                I am continuously improving my skills by exploring modern web technologies 
-                and staying updated with industry trends. As an active member of the 
-                <strong> Toastmasters Club</strong>, I also work on enhancing my communication 
-                and leadership skills, which help me collaborate effectively in team environments.
+                I focus on clean, well-tested code and user-friendly design, and I keep
+                learning modern web technologies and industry practices. As
+                <strong> Vice President PR of the Wattala Toastmasters Club</strong> and a team
+                leader on academic projects and hackathons, I bring strong communication
+                and leadership skills to collaborative engineering teams.
               </p>
               <div className="about-tags">
                 <span className="tag">Full-Stack Development</span>
@@ -82,6 +103,8 @@ const About = () => {
                 <span className="tag">Next.js</span>
                 <span className="tag">Laravel</span>
                 <span className="tag">Node.js</span>
+                <span className="tag">FastAPI</span>
+                <span className="tag">n8n Automation</span>
                 <span className="tag">UI/UX Design</span>
                 <span className="tag">Problem Solving</span>
               </div>
@@ -106,6 +129,20 @@ const About = () => {
           </div>
 
           <div className="about-right">
+            <div className="about-education">
+              <h3>Experience</h3>
+              <div className="education-timeline">
+                {experience.map((exp, index) => (
+                  <div key={index} className="education-item glass-card">
+                    <div className="education-period">{exp.period}</div>
+                    <h4 className="education-title">{exp.title}</h4>
+                    <p className="education-institution">{exp.institution}</p>
+                    <p className="education-details">{exp.details}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+
             <div className="about-education">
               <h3>Education Journey</h3>
               <div className="education-timeline">

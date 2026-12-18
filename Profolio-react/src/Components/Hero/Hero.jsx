@@ -57,14 +57,14 @@ const Hero = () => {
           <div className="hero-role">
             <span className="role-text">Computer Science Undergraduate</span>
             <span className="role-divider">|</span>
-            <span className="role-text">Full-Stack Developer</span>
+            <span className="role-text">Intern Software Engineer @ Printcare PLC</span>
           </div>
 
           <p className="hero-description">
-            I am a passionate and detail-oriented developer with a strong interest in 
-            full-stack web development, specializing in front-end technologies like 
-            React and back-end development using Node.js. I enjoy building efficient, 
-            user-friendly applications by combining clean code with practical functionality.
+            Full-stack developer working with Laravel, PHP, MySQL, React, Next.js, Node.js
+            and FastAPI. Founder of Naari, a Sri Lankan saree e-commerce store I built from
+            scratch, and currently building workflow automation and internal tools at
+            Printcare with n8n, Python and React.
           </p>
 
           <div className="hero-actions">
@@ -104,7 +104,7 @@ const Hero = () => {
             </div>
             <div className="profile-stats">
               <div className="stat">
-                <span className="stat-number">5+</span>
+                <span className="stat-number">15+</span>
                 <span className="stat-label">Projects</span>
               </div>
               <div className="stat">
@@ -112,7 +112,7 @@ const Hero = () => {
                 <span className="stat-label">Year Student</span>
               </div>
               <div className="stat">
-                <span className="stat-number">7+</span>
+                <span className="stat-number">20+</span>
                 <span className="stat-label">Technologies</span>
               </div>
             </div>

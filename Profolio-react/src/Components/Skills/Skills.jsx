@@ -26,6 +26,8 @@ const Skills = () => {
     { name: "Draw.io", category: "Design" },
     { name: "Git/GitHub", category: "Version Control" },
     { name: "MS Office", category: "Productivity" },
+    { name: "n8n", category: "Automation" },
+    { name: "Firestore", category: "Database" },
     { name: "Docker", category: "DevOps" },           // Dockerfile for Railway
     { name: "Railway", category: "Deployment" },      // Backend deployment
     { name: "Vercel", category: "Deployment" },       // Frontend deployment
@@ -47,6 +49,12 @@ const Skills = () => {
     { name: "Tailwind CSS", icon: "🌊", desc: "Utility-first CSS" },
     { name: "Axios", icon: "📡", desc: "HTTP client" },
     { name: "Laravel Sanctum", icon: "🔐", desc: "API authentication" },
+    { name: "Livewire", icon: "⚡", desc: "Laravel reactive UI" },
+    { name: "Express", icon: "🚂", desc: "Node.js REST APIs" },
+    { name: "Spring Boot", icon: "🍃", desc: "Java REST APIs" },
+    { name: "FastAPI", icon: "🚀", desc: "Python APIs" },
+    { name: "Flask", icon: "🧪", desc: "Python web apps" },
+    { name: "Angular", icon: "🅰️", desc: "Frontend framework" },
   ];
 
   return (

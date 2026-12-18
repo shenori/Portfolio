@@ -52,7 +52,7 @@ const Footer = () => {
               Shenori<span>.</span>
             </Link>
             <p className="footer-tagline">
-              Computer Science Undergraduate | Frontend Developer
+              Computer Science Undergraduate | Full-Stack Developer
             </p>
             <div className="footer-social">
               {socialLinks.map((social, index) => (
